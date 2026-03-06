@@ -35,4 +35,8 @@ System.out.println("Sueldo Neto: " + Sneto);
     }     
 }    
 
-    
+class Modificacion    {
+    public static void main(String[] args ){
+        System.out.print("Hola con todos...!!!");
+    }
+}
